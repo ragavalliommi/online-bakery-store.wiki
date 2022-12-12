@@ -1,5 +1,3 @@
-<h1> Final Iteration </h1>
-
 <h3> OBS Requirements </h3>
 
 Users can buy bakery items from the online bakery store. To make a purchase, first time users should be able to sign up and create an account. Once the account is created the user should be allowed to login to the web application. Existing users can directly login with their credentials. 
